@@ -11,7 +11,7 @@ def client():
 def test_index_says_hello(client):
     response = client.get("/")
     assert response.status_code == 200
-    assert response.get_json()["message"] == "Hello from tekton-python-demo"
+    assert response.get_json()["message"] == "Hello from tekton-python-demo, (pipeline demo)"
 
 
 def test_health_is_ok(client):

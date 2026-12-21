@@ -11,7 +11,7 @@ def create_app() -> Flask:
     @app.get("/")
     def index():
         return jsonify(
-            message="Hello from tekton-python-demo",
+            message="Hello from tekton-python-demo, (pipeline demo)",
             # Set by the Deployment, so you can see which build is live.
             version=os.environ.get("APP_VERSION", "dev"),
         )
